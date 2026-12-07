@@ -1,0 +1,202 @@
+/*
+ * Generated from the Talking Scripts design system (tokens.json v1, 2026-12-07).
+ * Do not edit: change the design system, mirror its tokens.json here, run design-tokens/generate.mjs.
+ * Light on :root; dark on [data-theme="dark"] (Studio Web) and .dark (admin).
+ */
+:root {
+  --ts-purple-50: #edecf7;
+  --ts-purple-100: #dbd9f0;
+  --ts-purple-200: #c8c6e3;
+  --ts-purple-300: #aba8d5;
+  --ts-purple-400: #8e8ac7;
+  --ts-purple-500: #6664b8;
+  --ts-purple-600: #5854a3;
+  --ts-purple-700: #46438a;
+  --ts-purple-800: #3d3a5c;
+  --ts-purple-900: #242158;
+  --ts-lilac-500: #9b71c1;
+  --ts-gold-500: #f6bc2a;
+  --ts-gold-700: #7a4d00;
+  --ts-orange-400: #ffa500;
+  --ts-grey-0: #ffffff;
+  --ts-grey-50: #f2f2f7;
+  --ts-grey-100: #e5e5ea;
+  --ts-grey-200: #d1d1d6;
+  --ts-grey-300: #c6c6c8;
+  --ts-grey-400: #aeaeb2;
+  --ts-grey-450: #98989f;
+  --ts-grey-500: #8e8e93;
+  --ts-grey-600: #6c6c70;
+  --ts-grey-650: #636366;
+  --ts-grey-700: #48484a;
+  --ts-grey-750: #3a3a3c;
+  --ts-grey-800: #2c2c2e;
+  --ts-grey-900: #1c1c1e;
+  --ts-grey-1000: #000000;
+  --ts-green-50: #d0fae5;
+  --ts-green-400: #55c959;
+  --ts-green-600: #009966;
+  --ts-green-700: #00704a;
+  --ts-green-950: #1a2e1a;
+  --ts-amber-50: #fffbea;
+  --ts-amber-950: #2e2a1a;
+  --ts-red-50: #fcf5f5;
+  --ts-red-300: #ff6961;
+  --ts-red-400: #ff3b30;
+  --ts-red-600: #d70c04;
+  --ts-red-950: #2e1a1a;
+  --ts-teal-300: #86c0c9;
+  --ts-teal-500: #4dbdb8;
+  --ts-teal-700: #1e7a6c;
+  --ts-blue-400: #5b9bd5;
+  --ts-cream-50: #fdfbf4;
+  --ts-cream-100: #faf3e0;
+  --ts-cream-300: #ebddb8;
+  --ts-brass-500: #c8912c;
+  --ts-brass-300: #e8b84b;
+  --ts-brass-800: #6b4a12;
+  --ts-surface-canvas: #f2f2f7;
+  --ts-surface-raised: #ffffff;
+  --ts-surface-plain: #ffffff;
+  --ts-surface-sunken: #e5e5ea;
+  --ts-surface-inverse: #1c1c1e;
+  --ts-surface-paper: #ffffff;
+  --ts-scrim: #00000066;
+  --ts-fill-neutral: #f2f2f7;
+  --ts-fill-brand: #6664b8;
+  --ts-fill-brand-pressed: #5854a3;
+  --ts-fill-brand-subtle: #dbd9f0;
+  --ts-fill-hover: #edecf7;
+  --ts-fill-disabled: #dbd9f0;
+  --ts-fill-success-subtle: #d0fae5;
+  --ts-fill-warning-subtle: #fffbea;
+  --ts-fill-danger-subtle: #fcf5f5;
+  --ts-text-primary: #000000;
+  --ts-text-secondary: #6c6c70;
+  --ts-text-tertiary: #8e8e93;
+  --ts-text-disabled: #aeaeb2;
+  --ts-text-on-brand: #ffffff;
+  --ts-text-brand: #6664b8;
+  --ts-text-success: #00704a;
+  --ts-text-warning: #7a4d00;
+  --ts-text-danger: #d70c04;
+  --ts-text-paper: #000000;
+  --ts-border-default: #d1d1d6;
+  --ts-border-focus: #6664b8;
+  --ts-signal-success: #009966;
+  --ts-signal-warning: #f6bc2a;
+  --ts-signal-danger: #d70c04;
+  --ts-highlight-line: #ffd60a66;
+  --ts-paper-watermark: #00000026;
+  --ts-brand-primary: #6664b8;
+  --ts-brand-secondary: #9b71c1;
+  --ts-doc-script: #9b71c1;
+  --ts-doc-side: #86c0c9;
+  --ts-doc-call-sheet: #f6bc2a;
+  --ts-doc-schedule: #5b9bd5;
+  --ts-accent-teal: #4dbdb8;
+  --ts-accent-teal-strong: #1e7a6c;
+  --ts-paywall-surface: #fdfbf4;
+  --ts-promo-surface: #faf3e0;
+  --ts-promo-border: #ebddb8;
+  --ts-promo-accent: #c8912c;
+  --ts-promo-text: #6b4a12;
+  --ts-shadow-card: 0 1px 3px rgba(0, 0, 0, 0.10);
+  --ts-shadow-raised: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --ts-shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.15);
+  --ts-space-1: 4px;
+  --ts-space-2: 8px;
+  --ts-space-3: 12px;
+  --ts-space-4: 16px;
+  --ts-space-5: 20px;
+  --ts-space-6: 24px;
+  --ts-space-8: 32px;
+  --ts-space-10: 40px;
+  --ts-space-12: 48px;
+  --ts-space-16: 64px;
+  --ts-radius-xs: 4px;
+  --ts-radius-sm: 8px;
+  --ts-radius-md: 12px;
+  --ts-radius-lg: 16px;
+  --ts-radius-xl: 20px;
+  --ts-radius-full: 9999px;
+  --ts-control-mobile: 50px;
+  --ts-control-web: 36px;
+  --ts-control-web-sm: 32px;
+  --ts-control-web-lg: 44px;
+  --ts-touch-min: 44px;
+  --ts-row-icon: 40px;
+  --ts-avatar-lg: 100px;
+  --ts-tab-bar: 49px;
+  --ts-font-display: "Barlow Condensed", "DIN Condensed", "Arial Narrow", sans-serif;
+  --ts-font-sans: Inter, -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", system-ui, sans-serif;
+  --ts-font-mono: "SF Mono", ui-monospace, "Roboto Mono", Menlo, Consolas, monospace;
+  --ts-font-script: "Courier Prime", "Courier New", Courier, monospace;
+}
+[data-theme="dark"], .dark {
+  --ts-surface-canvas: #1c1c1e;
+  --ts-surface-raised: #2c2c2e;
+  --ts-surface-plain: #1c1c1e;
+  --ts-surface-sunken: #3a3a3c;
+  --ts-surface-inverse: #f2f2f7;
+  --ts-surface-paper: #ffffff;
+  --ts-scrim: #00000099;
+  --ts-fill-neutral: #2c2c2e;
+  --ts-fill-brand: #6664b8;
+  --ts-fill-brand-pressed: #5854a3;
+  --ts-fill-brand-subtle: #3d3a5c;
+  --ts-fill-hover: #3a3a3c;
+  --ts-fill-disabled: #3a3a3c;
+  --ts-fill-success-subtle: #1a2e1a;
+  --ts-fill-warning-subtle: #2e2a1a;
+  --ts-fill-danger-subtle: #2e1a1a;
+  --ts-text-primary: #ffffff;
+  --ts-text-secondary: #98989f;
+  --ts-text-tertiary: #8e8e93;
+  --ts-text-disabled: #636366;
+  --ts-text-on-brand: #ffffff;
+  --ts-text-brand: #aba8d5;
+  --ts-text-success: #55c959;
+  --ts-text-warning: #ffa500;
+  --ts-text-danger: #ff6961;
+  --ts-text-paper: #000000;
+  --ts-border-default: #3a3a3c;
+  --ts-border-focus: #aba8d5;
+  --ts-signal-success: #55c959;
+  --ts-signal-warning: #ffa500;
+  --ts-signal-danger: #ff3b30;
+  --ts-highlight-line: #ffd60a66;
+  --ts-paper-watermark: #00000026;
+  --ts-brand-primary: #6664b8;
+  --ts-brand-secondary: #9b71c1;
+  --ts-doc-script: #9b71c1;
+  --ts-doc-side: #86c0c9;
+  --ts-doc-call-sheet: #f6bc2a;
+  --ts-doc-schedule: #5b9bd5;
+  --ts-accent-teal: #4dbdb8;
+  --ts-accent-teal-strong: #1e7a6c;
+  --ts-paywall-surface: #1c1c1e;
+  --ts-promo-surface: #2c2c2e;
+  --ts-promo-border: #c8912c66;
+  --ts-promo-accent: #c8912c;
+  --ts-promo-text: #e8b84b;
+  --ts-shadow-card: 0 1px 3px rgba(0, 0, 0, 0.40);
+  --ts-shadow-raised: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --ts-shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+.ts-display-xl { font-family: var(--ts-font-display); font-size: 56px; line-height: 60px; font-weight: 700; }
+.ts-display-lg { font-family: var(--ts-font-display); font-size: 34px; line-height: 38px; font-weight: 700; }
+.ts-display-md { font-family: var(--ts-font-display); font-size: 20px; line-height: 24px; font-weight: 700; letter-spacing: 0.02em; }
+.ts-title-lg { font-family: var(--ts-font-sans); font-size: 28px; line-height: 34px; font-weight: 600; }
+.ts-title-md { font-family: var(--ts-font-sans); font-size: 24px; line-height: 30px; font-weight: 600; }
+.ts-title-sm { font-family: var(--ts-font-sans); font-size: 18px; line-height: 24px; font-weight: 600; }
+.ts-headline { font-family: var(--ts-font-sans); font-size: 17px; line-height: 22px; font-weight: 600; }
+.ts-body-lg { font-family: var(--ts-font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
+.ts-body { font-family: var(--ts-font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
+.ts-label { font-family: var(--ts-font-sans); font-size: 14px; line-height: 20px; font-weight: 500; }
+.ts-caption { font-family: var(--ts-font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }
+.ts-badge { font-family: var(--ts-font-sans); font-size: 12px; line-height: 16px; font-weight: 500; }
+.ts-overline { font-family: var(--ts-font-sans); font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; }
+.ts-micro { font-family: var(--ts-font-sans); font-size: 10px; line-height: 14px; font-weight: 500; }
+.ts-code { font-family: var(--ts-font-mono); font-size: 13px; line-height: 20px; font-weight: 400; }
+.ts-screenplay { font-family: var(--ts-font-script); font-size: 12px; line-height: 16px; font-weight: 400; }

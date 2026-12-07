@@ -1,0 +1,603 @@
+{
+ "version": 1,
+ "color": {
+  "purple-50": {
+   "light": "#edecf7",
+   "dark": "#edecf7"
+  },
+  "purple-100": {
+   "light": "#dbd9f0",
+   "dark": "#dbd9f0"
+  },
+  "purple-200": {
+   "light": "#c8c6e3",
+   "dark": "#c8c6e3"
+  },
+  "purple-300": {
+   "light": "#aba8d5",
+   "dark": "#aba8d5"
+  },
+  "purple-400": {
+   "light": "#8e8ac7",
+   "dark": "#8e8ac7"
+  },
+  "purple-500": {
+   "light": "#6664b8",
+   "dark": "#6664b8"
+  },
+  "purple-600": {
+   "light": "#5854a3",
+   "dark": "#5854a3"
+  },
+  "purple-700": {
+   "light": "#46438a",
+   "dark": "#46438a"
+  },
+  "purple-800": {
+   "light": "#3d3a5c",
+   "dark": "#3d3a5c"
+  },
+  "purple-900": {
+   "light": "#242158",
+   "dark": "#242158"
+  },
+  "lilac-500": {
+   "light": "#9b71c1",
+   "dark": "#9b71c1"
+  },
+  "gold-500": {
+   "light": "#f6bc2a",
+   "dark": "#f6bc2a"
+  },
+  "gold-700": {
+   "light": "#7a4d00",
+   "dark": "#7a4d00"
+  },
+  "orange-400": {
+   "light": "#ffa500",
+   "dark": "#ffa500"
+  },
+  "grey-0": {
+   "light": "#ffffff",
+   "dark": "#ffffff"
+  },
+  "grey-50": {
+   "light": "#f2f2f7",
+   "dark": "#f2f2f7"
+  },
+  "grey-100": {
+   "light": "#e5e5ea",
+   "dark": "#e5e5ea"
+  },
+  "grey-200": {
+   "light": "#d1d1d6",
+   "dark": "#d1d1d6"
+  },
+  "grey-300": {
+   "light": "#c6c6c8",
+   "dark": "#c6c6c8"
+  },
+  "grey-400": {
+   "light": "#aeaeb2",
+   "dark": "#aeaeb2"
+  },
+  "grey-450": {
+   "light": "#98989f",
+   "dark": "#98989f"
+  },
+  "grey-500": {
+   "light": "#8e8e93",
+   "dark": "#8e8e93"
+  },
+  "grey-600": {
+   "light": "#6c6c70",
+   "dark": "#6c6c70"
+  },
+  "grey-650": {
+   "light": "#636366",
+   "dark": "#636366"
+  },
+  "grey-700": {
+   "light": "#48484a",
+   "dark": "#48484a"
+  },
+  "grey-750": {
+   "light": "#3a3a3c",
+   "dark": "#3a3a3c"
+  },
+  "grey-800": {
+   "light": "#2c2c2e",
+   "dark": "#2c2c2e"
+  },
+  "grey-900": {
+   "light": "#1c1c1e",
+   "dark": "#1c1c1e"
+  },
+  "grey-1000": {
+   "light": "#000000",
+   "dark": "#000000"
+  },
+  "green-50": {
+   "light": "#d0fae5",
+   "dark": "#d0fae5"
+  },
+  "green-400": {
+   "light": "#55c959",
+   "dark": "#55c959"
+  },
+  "green-600": {
+   "light": "#009966",
+   "dark": "#009966"
+  },
+  "green-700": {
+   "light": "#00704a",
+   "dark": "#00704a"
+  },
+  "green-950": {
+   "light": "#1a2e1a",
+   "dark": "#1a2e1a"
+  },
+  "amber-50": {
+   "light": "#fffbea",
+   "dark": "#fffbea"
+  },
+  "amber-950": {
+   "light": "#2e2a1a",
+   "dark": "#2e2a1a"
+  },
+  "red-50": {
+   "light": "#fcf5f5",
+   "dark": "#fcf5f5"
+  },
+  "red-300": {
+   "light": "#ff6961",
+   "dark": "#ff6961"
+  },
+  "red-400": {
+   "light": "#ff3b30",
+   "dark": "#ff3b30"
+  },
+  "red-600": {
+   "light": "#d70c04",
+   "dark": "#d70c04"
+  },
+  "red-950": {
+   "light": "#2e1a1a",
+   "dark": "#2e1a1a"
+  },
+  "teal-300": {
+   "light": "#86c0c9",
+   "dark": "#86c0c9"
+  },
+  "teal-500": {
+   "light": "#4dbdb8",
+   "dark": "#4dbdb8"
+  },
+  "teal-700": {
+   "light": "#1e7a6c",
+   "dark": "#1e7a6c"
+  },
+  "blue-400": {
+   "light": "#5b9bd5",
+   "dark": "#5b9bd5"
+  },
+  "cream-50": {
+   "light": "#fdfbf4",
+   "dark": "#fdfbf4"
+  },
+  "cream-100": {
+   "light": "#faf3e0",
+   "dark": "#faf3e0"
+  },
+  "cream-300": {
+   "light": "#ebddb8",
+   "dark": "#ebddb8"
+  },
+  "brass-500": {
+   "light": "#c8912c",
+   "dark": "#c8912c"
+  },
+  "brass-300": {
+   "light": "#e8b84b",
+   "dark": "#e8b84b"
+  },
+  "brass-800": {
+   "light": "#6b4a12",
+   "dark": "#6b4a12"
+  },
+  "surface-canvas": {
+   "light": "#f2f2f7",
+   "dark": "#1c1c1e"
+  },
+  "surface-raised": {
+   "light": "#ffffff",
+   "dark": "#2c2c2e"
+  },
+  "surface-plain": {
+   "light": "#ffffff",
+   "dark": "#1c1c1e"
+  },
+  "surface-sunken": {
+   "light": "#e5e5ea",
+   "dark": "#3a3a3c"
+  },
+  "surface-inverse": {
+   "light": "#1c1c1e",
+   "dark": "#f2f2f7"
+  },
+  "surface-paper": {
+   "light": "#ffffff",
+   "dark": "#ffffff"
+  },
+  "scrim": {
+   "light": "#00000066",
+   "dark": "#00000099"
+  },
+  "fill-neutral": {
+   "light": "#f2f2f7",
+   "dark": "#2c2c2e"
+  },
+  "fill-brand": {
+   "light": "#6664b8",
+   "dark": "#6664b8"
+  },
+  "fill-brand-pressed": {
+   "light": "#5854a3",
+   "dark": "#5854a3"
+  },
+  "fill-brand-subtle": {
+   "light": "#dbd9f0",
+   "dark": "#3d3a5c"
+  },
+  "fill-hover": {
+   "light": "#edecf7",
+   "dark": "#3a3a3c"
+  },
+  "fill-disabled": {
+   "light": "#dbd9f0",
+   "dark": "#3a3a3c"
+  },
+  "fill-success-subtle": {
+   "light": "#d0fae5",
+   "dark": "#1a2e1a"
+  },
+  "fill-warning-subtle": {
+   "light": "#fffbea",
+   "dark": "#2e2a1a"
+  },
+  "fill-danger-subtle": {
+   "light": "#fcf5f5",
+   "dark": "#2e1a1a"
+  },
+  "text-primary": {
+   "light": "#000000",
+   "dark": "#ffffff"
+  },
+  "text-secondary": {
+   "light": "#6c6c70",
+   "dark": "#98989f"
+  },
+  "text-tertiary": {
+   "light": "#8e8e93",
+   "dark": "#8e8e93"
+  },
+  "text-disabled": {
+   "light": "#aeaeb2",
+   "dark": "#636366"
+  },
+  "text-on-brand": {
+   "light": "#ffffff",
+   "dark": "#ffffff"
+  },
+  "text-brand": {
+   "light": "#6664b8",
+   "dark": "#aba8d5"
+  },
+  "text-success": {
+   "light": "#00704a",
+   "dark": "#55c959"
+  },
+  "text-warning": {
+   "light": "#7a4d00",
+   "dark": "#ffa500"
+  },
+  "text-danger": {
+   "light": "#d70c04",
+   "dark": "#ff6961"
+  },
+  "text-paper": {
+   "light": "#000000",
+   "dark": "#000000"
+  },
+  "border-default": {
+   "light": "#d1d1d6",
+   "dark": "#3a3a3c"
+  },
+  "border-focus": {
+   "light": "#6664b8",
+   "dark": "#aba8d5"
+  },
+  "signal-success": {
+   "light": "#009966",
+   "dark": "#55c959"
+  },
+  "signal-warning": {
+   "light": "#f6bc2a",
+   "dark": "#ffa500"
+  },
+  "signal-danger": {
+   "light": "#d70c04",
+   "dark": "#ff3b30"
+  },
+  "highlight-line": {
+   "light": "#ffd60a66",
+   "dark": "#ffd60a66"
+  },
+  "paper-watermark": {
+   "light": "#00000026",
+   "dark": "#00000026"
+  },
+  "brand-primary": {
+   "light": "#6664b8",
+   "dark": "#6664b8"
+  },
+  "brand-secondary": {
+   "light": "#9b71c1",
+   "dark": "#9b71c1"
+  },
+  "doc-script": {
+   "light": "#9b71c1",
+   "dark": "#9b71c1"
+  },
+  "doc-side": {
+   "light": "#86c0c9",
+   "dark": "#86c0c9"
+  },
+  "doc-call-sheet": {
+   "light": "#f6bc2a",
+   "dark": "#f6bc2a"
+  },
+  "doc-schedule": {
+   "light": "#5b9bd5",
+   "dark": "#5b9bd5"
+  },
+  "accent-teal": {
+   "light": "#4dbdb8",
+   "dark": "#4dbdb8"
+  },
+  "accent-teal-strong": {
+   "light": "#1e7a6c",
+   "dark": "#1e7a6c"
+  },
+  "paywall-surface": {
+   "light": "#fdfbf4",
+   "dark": "#1c1c1e"
+  },
+  "promo-surface": {
+   "light": "#faf3e0",
+   "dark": "#2c2c2e"
+  },
+  "promo-border": {
+   "light": "#ebddb8",
+   "dark": "#c8912c66"
+  },
+  "promo-accent": {
+   "light": "#c8912c",
+   "dark": "#c8912c"
+  },
+  "promo-text": {
+   "light": "#6b4a12",
+   "dark": "#e8b84b"
+  }
+ },
+ "spacing": {
+  "space-1": "4px",
+  "space-2": "8px",
+  "space-3": "12px",
+  "space-4": "16px",
+  "space-5": "20px",
+  "space-6": "24px",
+  "space-8": "32px",
+  "space-10": "40px",
+  "space-12": "48px",
+  "space-16": "64px"
+ },
+ "radius": {
+  "radius-xs": "4px",
+  "radius-sm": "8px",
+  "radius-md": "12px",
+  "radius-lg": "16px",
+  "radius-xl": "20px",
+  "radius-full": "9999px"
+ },
+ "size": {
+  "control-mobile": "50px",
+  "control-web": "36px",
+  "control-web-sm": "32px",
+  "control-web-lg": "44px",
+  "touch-min": "44px",
+  "row-icon": "40px",
+  "avatar-lg": "100px",
+  "tab-bar": "49px"
+ },
+ "shadow": {
+  "shadow-card": {
+   "light": "0 1px 3px rgba(0, 0, 0, 0.10)",
+   "dark": "0 1px 3px rgba(0, 0, 0, 0.40)"
+  },
+  "shadow-raised": {
+   "light": "0 4px 12px rgba(0, 0, 0, 0.12)",
+   "dark": "0 4px 12px rgba(0, 0, 0, 0.45)"
+  },
+  "shadow-modal": {
+   "light": "0 8px 24px rgba(0, 0, 0, 0.15)",
+   "dark": "0 8px 24px rgba(0, 0, 0, 0.55)"
+  }
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "display": "\"Barlow Condensed\", \"DIN Condensed\", \"Arial Narrow\", sans-serif",
+   "sans": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", Roboto, \"Segoe UI\", system-ui, sans-serif",
+   "mono": "\"SF Mono\", ui-monospace, \"Roboto Mono\", Menlo, Consolas, monospace",
+   "script": "\"Courier Prime\", \"Courier New\", Courier, monospace"
+  },
+  "groups": [
+   {
+    "name": "Display",
+    "family": "display",
+    "styles": [
+     {
+      "name": "display-xl",
+      "fontSize": "56px",
+      "lineHeight": "60px",
+      "fontWeight": 700,
+      "sample": "Talking Scripts",
+      "usage": "The biggest moments: the iPad sidebar, a Studio project title, onboarding counters. Was DIN Condensed 56 on iOS."
+     },
+     {
+      "name": "display-lg",
+      "fontSize": "34px",
+      "lineHeight": "38px",
+      "fontWeight": 700,
+      "sample": "Support",
+      "usage": "Screen headlines set in the brand face (iOS .title, Android Title)."
+     },
+     {
+      "name": "display-md",
+      "fontSize": "20px",
+      "lineHeight": "24px",
+      "fontWeight": 700,
+      "letterSpacing": "0.02em",
+      "sample": "Quick start",
+      "usage": "Short brand-face labels: form section heads and empty-state titles that were DIN Condensed (.tsFont(.headline))."
+     }
+    ]
+   },
+   {
+    "name": "Titles",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "title-lg",
+      "fontSize": "28px",
+      "lineHeight": "34px",
+      "fontWeight": 600,
+      "sample": "Welcome back",
+      "usage": "Page titles on web (Studio Web Heading large, admin page titles) and the profile name on mobile."
+     },
+     {
+      "name": "title-md",
+      "fontSize": "24px",
+      "lineHeight": "30px",
+      "fontWeight": 600,
+      "sample": "Settings",
+      "usage": "Top-bar titles on mobile, dialog and section titles on web."
+     },
+     {
+      "name": "title-sm",
+      "fontSize": "18px",
+      "lineHeight": "24px",
+      "fontWeight": 600,
+      "sample": "Distribution",
+      "usage": "Card and panel titles."
+     },
+     {
+      "name": "headline",
+      "fontSize": "17px",
+      "lineHeight": "22px",
+      "fontWeight": 600,
+      "sample": "Continue",
+      "usage": "Mobile button labels and emphasised row titles."
+     }
+    ]
+   },
+   {
+    "name": "Body",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "body-lg",
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontWeight": 400,
+      "sample": "Pick the voice for each character.",
+      "usage": "Script titles in rows, lead paragraphs, large web buttons."
+     },
+     {
+      "name": "body",
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": 400,
+      "sample": "Shared with 12 people in this hub.",
+      "usage": "Default text on every platform: rows, table cells, descriptions."
+     },
+     {
+      "name": "label",
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": 500,
+      "sample": "Upload script",
+      "usage": "Web buttons, field labels, tabs and pills."
+     },
+     {
+      "name": "caption",
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": 400,
+      "sample": "Updated 2 days ago",
+      "usage": "Metadata under a title, helper text, timestamps."
+     },
+     {
+      "name": "badge",
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": 500,
+      "sample": "Call Sheet",
+      "usage": "Badges, status pills, chips."
+     },
+     {
+      "name": "overline",
+      "fontSize": "11px",
+      "lineHeight": "16px",
+      "fontWeight": 600,
+      "letterSpacing": "0.06em",
+      "sample": "RECENT",
+      "usage": "Uppercase group labels (sidebar groups, list section heads)."
+     },
+     {
+      "name": "micro",
+      "fontSize": "10px",
+      "lineHeight": "14px",
+      "fontWeight": 500,
+      "sample": "2:14",
+      "usage": "The scrub bubble and the tiniest metadata. Avoid for anything else."
+     }
+    ]
+   },
+   {
+    "name": "Code and script",
+    "family": "mono",
+    "styles": [
+     {
+      "name": "code",
+      "fontSize": "13px",
+      "lineHeight": "20px",
+      "fontWeight": 400,
+      "sample": "G57bJOOsX9ZXLsXdlR7BRGZqYZi2",
+      "usage": "IDs, hashes and tokens (admin, debug)."
+     },
+     {
+      "name": "screenplay",
+      "family": "script",
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": 400,
+      "sample": "INT. KITCHEN - NIGHT",
+      "usage": "Script text on the page. The page scales it with the reader's zoom."
+     }
+    ]
+   }
+  ]
+ }
+}
