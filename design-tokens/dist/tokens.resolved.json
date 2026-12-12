@@ -117,6 +117,10 @@
    "light": "#000000",
    "dark": "#000000"
   },
+  "night-950": {
+   "light": "#0e0b16",
+   "dark": "#0e0b16"
+  },
   "green-50": {
    "light": "#d0fae5",
    "dark": "#d0fae5"
@@ -388,6 +392,38 @@
   "promo-text": {
    "light": "#6b4a12",
    "dark": "#e8b84b"
+  },
+  "site-night": {
+   "light": "#0e0b16",
+   "dark": "#0e0b16"
+  },
+  "site-black": {
+   "light": "#000000",
+   "dark": "#000000"
+  },
+  "site-tint": {
+   "light": "#edecf7",
+   "dark": "#edecf7"
+  },
+  "site-text": {
+   "light": "#ffffff",
+   "dark": "#ffffff"
+  },
+  "site-text-secondary": {
+   "light": "#ffffffd1",
+   "dark": "#ffffffd1"
+  },
+  "site-text-tertiary": {
+   "light": "#ffffffa6",
+   "dark": "#ffffffa6"
+  },
+  "site-accent": {
+   "light": "#aba8d5",
+   "dark": "#aba8d5"
+  },
+  "site-nav": {
+   "light": "#46438a9e",
+   "dark": "#46438a9e"
   }
  },
  "spacing": {

@@ -1,5 +1,5 @@
 /*
- * Generated from the Talking Scripts design system (tokens.json v1, 2026-12-07).
+ * Generated from the Talking Scripts design system (tokens.json v1, 2026-12-12).
  * Do not edit: change the design system, mirror its tokens.json here, run design-tokens/generate.mjs.
  * Light on :root; dark on [data-theme="dark"] (Studio Web) and .dark (admin).
  */
@@ -33,6 +33,7 @@
   --ts-grey-800: #2c2c2e;
   --ts-grey-900: #1c1c1e;
   --ts-grey-1000: #000000;
+  --ts-night-950: #0e0b16;
   --ts-green-50: #d0fae5;
   --ts-green-400: #55c959;
   --ts-green-600: #009966;
@@ -101,6 +102,14 @@
   --ts-promo-border: #ebddb8;
   --ts-promo-accent: #c8912c;
   --ts-promo-text: #6b4a12;
+  --ts-site-night: #0e0b16;
+  --ts-site-black: #000000;
+  --ts-site-tint: #edecf7;
+  --ts-site-text: #ffffff;
+  --ts-site-text-secondary: #ffffffd1;
+  --ts-site-text-tertiary: #ffffffa6;
+  --ts-site-accent: #aba8d5;
+  --ts-site-nav: #46438a9e;
   --ts-shadow-card: 0 1px 3px rgba(0, 0, 0, 0.10);
   --ts-shadow-raised: 0 4px 12px rgba(0, 0, 0, 0.12);
   --ts-shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.15);
@@ -180,6 +189,14 @@
   --ts-promo-border: #c8912c66;
   --ts-promo-accent: #c8912c;
   --ts-promo-text: #e8b84b;
+  --ts-site-night: #0e0b16;
+  --ts-site-black: #000000;
+  --ts-site-tint: #edecf7;
+  --ts-site-text: #ffffff;
+  --ts-site-text-secondary: #ffffffd1;
+  --ts-site-text-tertiary: #ffffffa6;
+  --ts-site-accent: #aba8d5;
+  --ts-site-nav: #46438a9e;
   --ts-shadow-card: 0 1px 3px rgba(0, 0, 0, 0.40);
   --ts-shadow-raised: 0 4px 12px rgba(0, 0, 0, 0.45);
   --ts-shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.55);

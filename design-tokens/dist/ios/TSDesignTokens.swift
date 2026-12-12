@@ -1,4 +1,4 @@
-// Generated from the Talking Scripts design system (tokens.json v1, 2026-12-07).
+// Generated from the Talking Scripts design system (tokens.json v1, 2026-12-12).
 // Do not edit: change the design system, mirror its tokens.json here, run design-tokens/generate.mjs.
 
 import SwiftUI
@@ -99,6 +99,22 @@ public enum TSDesignTokens {
         public static let promoAccent = SwiftUI.Color(tsLight: 0xC8912C, dark: 0xC8912C)
         /// Promotion banner words (default). On promo-surface.
         public static let promoText = SwiftUI.Color(tsLight: 0x6B4A12, dark: 0xE8B84B)
+        /// Website: the page, the poster wall, Contact and the footer.
+        public static let siteNight = SwiftUI.Color(tsLight: 0x0E0B16, dark: 0x0E0B16)
+        /// Website: Talking Scripts Studio and About. True black, so the purple glow and the black-and-white photo read.
+        public static let siteBlack = SwiftUI.Color(tsLight: 0x000000, dark: 0x000000)
+        /// Website: Try it out, behind the ribbon.
+        public static let siteTint = SwiftUI.Color(tsLight: 0xEDECF7, dark: 0xEDECF7)
+        /// Website: headlines and words on night, black, photos and brand fills.
+        public static let siteText = SwiftUI.Color(tsLight: 0xFFFFFF, dark: 0xFFFFFF)
+        /// Website: body copy and menu links on dark (82% white). Passes 4.5:1 on night and black.
+        public static let siteTextSecondary = SwiftUI.Color(tsLight: 0xFFFFFF, lightAlpha: 0.82, dark: 0xFFFFFF, darkAlpha: 0.82)
+        /// Website: labels, captions and footer links on dark (65% white). Passes 4.5:1 on night and black.
+        public static let siteTextTertiary = SwiftUI.Color(tsLight: 0xFFFFFF, lightAlpha: 0.65, dark: 0xFFFFFF, darkAlpha: 0.65)
+        /// Website: eyebrows, quote labels and ticks on dark.
+        public static let siteAccent = SwiftUI.Color(tsLight: 0xABA8D5, dark: 0xABA8D5)
+        /// Website: the menu bar once the page scrolls, as frosted glass (purple-700 at 62%, blurred 16).
+        public static let siteNav = SwiftUI.Color(tsLight: 0x46438A, lightAlpha: 0.62, dark: 0x46438A, darkAlpha: 0.62)
     }
 
     /// The scales every role points at. For charts and illustrations only.
@@ -132,6 +148,7 @@ public enum TSDesignTokens {
         public static let grey800 = SwiftUI.Color(tsLight: 0x2C2C2E, dark: 0x2C2C2E)
         public static let grey900 = SwiftUI.Color(tsLight: 0x1C1C1E, dark: 0x1C1C1E)
         public static let grey1000 = SwiftUI.Color(tsLight: 0x000000, dark: 0x000000)
+        public static let night950 = SwiftUI.Color(tsLight: 0x0E0B16, dark: 0x0E0B16)
         public static let green50 = SwiftUI.Color(tsLight: 0xD0FAE5, dark: 0xD0FAE5)
         public static let green400 = SwiftUI.Color(tsLight: 0x55C959, dark: 0x55C959)
         public static let green600 = SwiftUI.Color(tsLight: 0x009966, dark: 0x009966)

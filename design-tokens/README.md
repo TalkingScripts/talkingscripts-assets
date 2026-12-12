@@ -13,7 +13,7 @@ The Talking Scripts design system's tokens, mirrored from Claude Design, and the
 | `generate.mjs` | Writes `dist/` from `tokens.json`. Node 18+, no dependencies |
 | `dist/ios/TSDesignTokens.swift` | `TSDesignTokens.Role.*` colours (switch with the appearance), `Scale.*`, `Spacing`, `Radius`, `Size`, `Text` styles. For talkingscripts-ios `TalkingScripts/TalkingScriptUI/Colors/` |
 | `dist/android/TSDesignTokens.kt` | `TSDesignTokens.Light.*` / `Dark.*` role colours, `Scale`, `Spacing`, `Radius`, `Size`, `Text`. For talkingscripts-android `ui/theme/` |
-| `dist/web/ts-tokens.css` | `--ts-*` custom properties: light on `:root`, dark on `[data-theme="dark"]` (Studio Web) and `.dark` (admin), plus `.ts-<style>` type classes. For talkingscripts-web and talkingscripts-admin |
+| `dist/web/ts-tokens.css` | `--ts-*` custom properties: light on `:root`, dark on `[data-theme="dark"]` (Studio Web) and `.dark` (admin), plus `.ts-<style>` type classes. For talkingscripts-web, talkingscripts-admin and talkingscripts-marketing-web (the website reads the `--ts-site-*` roles) |
 | `dist/tokens.resolved.json` | Every value resolved per theme, for anything else |
 
 ## Syncing a change

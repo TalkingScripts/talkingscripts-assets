@@ -1,4 +1,4 @@
-// Generated from the Talking Scripts design system (tokens.json v1, 2026-12-07).
+// Generated from the Talking Scripts design system (tokens.json v1, 2026-12-12).
 // Do not edit: change the design system, mirror its tokens.json here, run design-tokens/generate.mjs.
 
 package com.talkingscripts.android.ui.theme
@@ -57,6 +57,14 @@ object TSDesignTokens {
         val promoBorder = Color(0xFFEBDDB8)
         val promoAccent = Color(0xFFC8912C)
         val promoText = Color(0xFF6B4A12)
+        val siteNight = Color(0xFF0E0B16)
+        val siteBlack = Color(0xFF000000)
+        val siteTint = Color(0xFFEDECF7)
+        val siteText = Color(0xFFFFFFFF)
+        val siteTextSecondary = Color(0xD1FFFFFF)
+        val siteTextTertiary = Color(0xA6FFFFFF)
+        val siteAccent = Color(0xFFABA8D5)
+        val siteNav = Color(0x9E46438A)
     }
 
     /** Role colours in dark. */
@@ -107,6 +115,14 @@ object TSDesignTokens {
         val promoBorder = Color(0x66C8912C)
         val promoAccent = Color(0xFFC8912C)
         val promoText = Color(0xFFE8B84B)
+        val siteNight = Color(0xFF0E0B16)
+        val siteBlack = Color(0xFF000000)
+        val siteTint = Color(0xFFEDECF7)
+        val siteText = Color(0xFFFFFFFF)
+        val siteTextSecondary = Color(0xD1FFFFFF)
+        val siteTextTertiary = Color(0xA6FFFFFF)
+        val siteAccent = Color(0xFFABA8D5)
+        val siteNav = Color(0x9E46438A)
     }
 
     /** The scales every role points at. For charts and illustrations only. */
@@ -140,6 +156,7 @@ object TSDesignTokens {
         val grey800 = Color(0xFF2C2C2E)
         val grey900 = Color(0xFF1C1C1E)
         val grey1000 = Color(0xFF000000)
+        val night950 = Color(0xFF0E0B16)
         val green50 = Color(0xFFD0FAE5)
         val green400 = Color(0xFF55C959)
         val green600 = Color(0xFF009966)

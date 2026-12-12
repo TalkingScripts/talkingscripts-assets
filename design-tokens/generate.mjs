@@ -10,6 +10,7 @@
 //   dist/android/TSDesignTokens.kt     talkingscripts-android  app/src/main/java/com/talkingscripts/android/ui/theme/
 //   dist/web/ts-tokens.css             talkingscripts-web  src/ (import before index.css's @theme)
 //   dist/web/ts-tokens.css             talkingscripts-admin  src/app/ (import before globals.css's @theme)
+//   dist/web/ts-tokens.css             talkingscripts-marketing-web  src/styles/ (import before global.css)
 //   dist/tokens.resolved.json          anything else: every value resolved, per theme
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
